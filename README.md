@@ -9,7 +9,6 @@ My interests span backend and frontend development, with a particular focus on P
 
 I am particularly interested in software architecture, database management, performance optimization, and collaborative development. I am always looking to explore new ideas, contribute to meaningful projects, and work with developers solving practical problems.
 
-<br/>
 <b>Selected Works</b>
 ![Divider](./assets/divider.gif)
 
@@ -18,7 +17,6 @@ Explore my development work and projects:
 - 💻 [**Software Projects**](https://tomiwajoseph.vercel.app/projects) – Explore my software development projects, technical implementations, and applications.
 - 🌐 [**Websites & Landing Pages**](https://tomiwajoseph.vercel.app/websites) – Explore websites and digital experiences I've designed and developed.
 
-<br/>
 <b>Connect</b>
 ![Divider](./assets/divider.gif)
 
