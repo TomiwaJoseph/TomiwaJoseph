@@ -1,6 +1,8 @@
 [![Tomiwa Joseph's GitHub Banner](./assets/GitHubHeader.png)](https://tomiwajoseph.vercel.app)
 
-## Focus & Professional Interests
+<h2>Focus & Professional Interests</h2>
+
+![Divider](./assets/divider.gif)
 
 I am a full-stack developer with a background in Industrial Design, focused on building functional, scalable, and user-centered digital products.
 
@@ -8,9 +10,11 @@ My interests span backend and frontend development, with a particular focus on P
 
 I am particularly interested in software architecture, database management, performance optimization, and collaborative development. I am always looking to explore new ideas, contribute to meaningful projects, and work with developers solving practical problems.
 
-![Divider](./assets/divider.gif)
 
-## Selected Works
+
+<h2>Selected Works</h2>
+
+![Divider](./assets/divider.gif)
 
 Explore my development work and projects:
 
